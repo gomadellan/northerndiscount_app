@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "711893181580",
+    "project_id": "northern-discount-7d780",
+    "storage_bucket": "northern-discount-7d780.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:711893181580:android:4cfe054a75201ba3d3c7a9",
+        "android_client_info": {
+          "package_name": "ca.northerndiscount.northerndiscount"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUSCjUWxcGJ-SnH4ozq4M9mYbFWNwxmCg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
